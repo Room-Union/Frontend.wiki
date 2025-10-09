@@ -1,5 +1,3 @@
-# useFunnel & useFunnelNav 훅 사용 가이드
-
 **📚 목차**
 
 - [소개](#소개)
